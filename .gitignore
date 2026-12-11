@@ -1,0 +1,5 @@
+/.lake
+# chat exports never get committed
+/chats/
+_chat*.txt
+WhatsApp Chat*
