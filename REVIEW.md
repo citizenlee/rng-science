@@ -16,21 +16,21 @@ equal such a sequence exactly ("replay"), which measured data would never do.
 ## Findings, most serious first
 
 **1. Papers and authors are named in public before any person has checked them.**
-The project's site lists 377 "unreviewed findings", 27 published and 1 embargoed for this
-screen. The unreviewed pages are public and name the paper. The post's own illustrative
-example is one of them: its page says "Reviewed by a human: not yet", "Authors emailed: not
-yet", "Written by Sonnet 5.5". The site promises authors 1 to 2 weeks to respond before
-publication, but the post says the authors of cases 3 and 4 were "recently emailed" and had
-not replied.
+On 11 Dec 2026 the project's site listed 377 "unreviewed findings", 27 published and 1
+embargoed for this screen. The post's own illustrative example is an unreviewed one, and its
+page is public and names the paper: "Reviewed by a human: not yet", "Authors emailed: not
+yet", "Written by Sonnet 5.5". The site says authors get 1 to 2 weeks to respond before a
+finding is published. The post says the authors of cases 4 and 5 were "recently emailed",
+and reports no reply yet in cases 3 and 4.
 
 **2. The "97% correct" figure cannot carry the list.**
 An AI model decided which hits were undisclosed with no innocent explanation. The author
 checked 34 of 419 (8%) and agreed with 33. The post does not say how the 34 were picked. A
 sample of 33 out of 34 cannot rule out a true accuracy of 85%; at 86%, about 58 of the listed
-papers are listed wrongly. The model was told not to read whole papers and not to run the
-replay, so it judges from extracts. In case 5 the authors' disclosure was in the deposited
-spreadsheet, which that step does not read. The counts also disagree: the post says 419
-papers and 34 reviewed, the site says 405 and 27.
+papers are listed wrongly. The model's instructions say to work from extracts of the paper, not to read
+whole papers, and not to run the replay. In case 5 the authors' disclosure was on the last
+sheet of the deposited spreadsheet, a place those instructions do not point to. The counts also disagree: the post says 419
+papers and 34 reviewed, the site showed 405 and 27.
 
 **3. A match shows where numbers came from, not why they are there.**
 The post moves from "these values came from a generator" to "fake" without closing the gap.
